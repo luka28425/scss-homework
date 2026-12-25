@@ -1,0 +1,172 @@
+.container {
+  background-image: url(./Frame\ \(1\).png);
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.container .box1 {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  padding: 10px;
+  gap: 40px;
+  margin-left: 300px;
+}
+.container .box1 .box2 {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.container .box1 .box2 .box3 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.container .box1 .box2 .box3 h1 {
+  color: white;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 40px;
+  font-weight: bold;
+}
+.container .box1 .box2 .box4 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.container .box1 .box2 .box4 .child1 {
+  color: rgb(197, 197, 197);
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 20px;
+}
+.container .box1 .box2 .box4 .child2 {
+  margin-top: 10px;
+  color: rgb(197, 197, 197);
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 20px;
+}
+.container .box1 .box2 .box4 .child3 {
+  color: white;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 20px;
+}
+.container .box1 .parent {
+  display: flex;
+  gap: 20px;
+}
+.container .box1 .parent .parent1 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.container .box1 .parent .parent1 .button1 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 15px;
+  color: white;
+  border: 0.5px solid white;
+  border-radius: 5px;
+  padding: 25px 35px;
+  width: 250px;
+  display: flex;
+  gap: 20px;
+  justify-content: start;
+  align-items: center;
+  cursor: pointer;
+}
+.container .box1 .parent .parent1 .button1:hover {
+  background: rgb(195, 245, 56);
+}
+.container .box1 .parent .parent1 .button2 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 15px;
+  color: white;
+  border: 0.5px solid white;
+  border-radius: 5px;
+  padding: 25px 35px;
+  width: 250px;
+  display: flex;
+  gap: 20px;
+  justify-content: start;
+  align-items: center;
+  cursor: pointer;
+}
+.container .box1 .parent .parent1 .button2:hover {
+  background: rgb(195, 245, 56);
+}
+.container .box1 .parent .parent1 .button3 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 15px;
+  color: white;
+  border: 0.5px solid white;
+  border-radius: 5px;
+  padding: 25px 35px;
+  width: 250px;
+  display: flex;
+  gap: 20px;
+  justify-content: start;
+  align-items: center;
+  cursor: pointer;
+}
+.container .box1 .parent .parent1 .button3:hover {
+  background: rgb(195, 245, 56);
+}
+.container .box1 .parent .parent2 {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.container .box1 .parent .parent2 .button4 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 15px;
+  color: white;
+  border: 0.5px solid white;
+  border-radius: 5px;
+  padding: 25px 35px;
+  display: flex;
+  gap: 20px;
+  justify-content: start;
+  align-items: center;
+  cursor: pointer;
+}
+.container .box1 .parent .parent2 .button4:hover {
+  background: rgb(195, 245, 56);
+}
+.container .box1 .parent .parent2 .button5 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 15px;
+  color: white;
+  border: 0.5px solid white;
+  border-radius: 5px;
+  padding: 25px 35px;
+  display: flex;
+  gap: 20px;
+  justify-content: start;
+  align-items: center;
+  cursor: pointer;
+}
+.container .box1 .parent .parent2 .button5:hover {
+  background: rgb(195, 245, 56);
+}
+.container .box1 .parent .parent2 .button6 {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 15px;
+  color: white;
+  border: 0.5px solid white;
+  border-radius: 5px;
+  padding: 25px 35px;
+  display: flex;
+  gap: 20px;
+  justify-content: start;
+  align-items: center;
+  cursor: pointer;
+}
+.container .box1 .parent .parent2 .button6:hover {
+  background: rgb(195, 245, 56);
+}
+.container .container1 {
+  display: flex;
+  margin-left: 180px;
+}/*# sourceMappingURL=style.css.map */

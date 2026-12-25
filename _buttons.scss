@@ -1,0 +1,7 @@
+@mixin flex($gap:0, $direction:row, $align:center, $justify:flex-start){
+    display: flex;
+    gap: $gap;
+    flex-direction: $direction;
+    align-items: $align;
+    justify-content: $justify;
+}
